@@ -1,7 +1,7 @@
 # 트러블 슈팅
 ## 컴포넌트
 ### TextField
-- `as`props로 Input과 Textarea를 별개로 렌더링할 수 있도록 처음에 구현
+- 초기에는 `as`props로 Input과 Textarea를 별개로 렌더링할 수 있도록 구현
 - 구현은 했으나 복잡한 타입 로직으로 코드의 가독성이 떨어져 협업 차원에서 적합하지 않다고 판단
 - Input, Textarea 컴포넌트는 분리, TextField 네임스페이스로 묶어 활용하는 것으로 최종 구현
 ### ProtectedRoute
