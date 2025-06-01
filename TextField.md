@@ -85,7 +85,7 @@ export const TextField = forwardRef(TextFieldInner) as <
 export default TextField;
 ```
 
-# 어떻게 해결했나
+# 어떻게 해결했을까?
 
 근본적인 해결을 위해 다음과 같은 리팩토링을 진행했습니다:
 1. 조건부 렌더링 제거 & 컴포넌트 분리
